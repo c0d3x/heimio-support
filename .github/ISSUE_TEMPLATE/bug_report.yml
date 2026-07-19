@@ -1,0 +1,54 @@
+name: Bug report
+description: Something in Heimio is broken or behaving oddly.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report! ⚠️ **This is public — never post your API key,
+        your hub's address/cloud ID, or anything personal.** Tip: the app can
+        fill the technical details for you — iPhone: Settings → Report a
+        problem → *Copy details*; Apple TV: Settings → About → scan the QR.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, what happened instead?
+      placeholder: "Pressed the Front Door tile on the TV, expected the detail page, got …"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the Rooms tab
+        2. …
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Apple TV
+        - iPhone / iPad
+        - Apple Watch
+        - Mac
+        - Several platforms
+    validations:
+      required: true
+  - type: textarea
+    id: technical-details
+    attributes:
+      label: Technical details
+      description: Paste the app's report here (Report a problem → Copy details), or write your app version + hub model/firmware by hand.
+      placeholder: |
+        - Heimio 8.29.2 (1) on tvOS 26.0
+        - Hub: Homey Pro (Early 2023), firmware 13.3.0
+        - Connection: lan · Pro · locale nb_NO
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: My report contains no API key, hub address/cloud ID, or personal data.
+          required: true

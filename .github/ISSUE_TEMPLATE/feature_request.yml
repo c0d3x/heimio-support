@@ -1,0 +1,26 @@
+name: Feature request
+description: An idea that would make Heimio better.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Heimio to do?
+      placeholder: "A tile that shows …"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would this help you day to day?
+      description: The real situation behind the idea helps more than the solution itself.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where does it belong?
+      options:
+        - Apple TV
+        - iPhone / iPad
+        - Apple Watch
+        - Mac
+        - Several platforms / not sure

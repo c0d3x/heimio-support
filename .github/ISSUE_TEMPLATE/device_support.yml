@@ -1,0 +1,53 @@
+name: Device support
+description: One of your devices shows a wrong or missing tile, control or reading.
+labels: ["device-support"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Heimio aims to give **every** device a sensible tile. When one of
+        yours doesn't get one, this report is how it gets fixed. ⚠️ Public
+        place — no API keys, no personal data.
+  - type: input
+    id: device
+    attributes:
+      label: Device brand + model
+      placeholder: "ID Lock 150"
+    validations:
+      required: true
+  - type: input
+    id: homey-app
+    attributes:
+      label: Homey app (driver) the device uses
+      placeholder: "ID Lock (com.idlock)"
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What's wrong?
+      options:
+        - No tile at all
+        - Tile exists but controls are missing/wrong
+        - Readings missing or formatted wrong
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: capabilities
+    attributes:
+      label: The device's capabilities
+      description: my.homey.app → the device → gear → Advanced shows its capability list — paste it (it contains no secrets).
+      placeholder: "locked, measure_battery, alarm_tamper, …"
+  - type: textarea
+    id: expectation
+    attributes:
+      label: What should Heimio show for it?
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where did you look?
+      options:
+        - Apple TV
+        - iPhone / iPad
+        - Apple Watch
+        - Mac
+        - Several platforms

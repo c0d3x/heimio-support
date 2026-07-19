@@ -1,0 +1,11 @@
+# Blank issues stay ENABLED on purpose: the app's "Report on GitHub" button
+# and the heimio.app/support page prefill a blank issue via ?body=… — GitHub
+# drops that prefill if blank issues are disabled.
+blank_issues_enabled: true
+contact_links:
+  - name: FAQ & support page
+    url: https://heimio.app/support
+    about: Requirements, remote access, the PIN rule, and purchase questions.
+  - name: Privacy policy
+    url: https://heimio.app/privacy
+    about: What Heimio does and does not do with your data.
