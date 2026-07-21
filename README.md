@@ -46,6 +46,7 @@ but glance over them before uploading.
 | Suggest a feature | [Feature request](../../issues/new?template=feature_request.yml) |
 | A device shows a wrong/missing tile or control | [Device support](../../issues/new?template=device_support.yml) |
 | Ask a question | [FAQ](https://heimio.app/support) first; open an issue if it's not covered |
+| Discuss the beta, compare setups | [Homey Community forum thread](https://community.homey.app/t/beta-heimio-native-apple-tv-apple-watch-iphone-mac-dashboard-for-homey-pro/) |
 
 English preferred — norsk går også helt fint.
 
